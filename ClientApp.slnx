@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DejanClientApp/DejanClientApp.csproj" />
+  <Project Path="DejanorderService/DejanOrderService.csproj" Id="3c97fc17-37dd-4dd4-9579-3742726cff3c" />
+</Solution>

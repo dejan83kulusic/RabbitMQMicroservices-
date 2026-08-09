@@ -1,0 +1,6 @@
+@DejanClientApp_HostAddress = http://localhost:5265
+
+GET {{DejanClientApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
